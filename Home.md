@@ -1,1 +1,1 @@
-Welcome to the jigoku wiki!
+WIP
